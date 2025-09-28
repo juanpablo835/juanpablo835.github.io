@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Celulares R-z - Compra, venta y cambio de smartphones. Los mejores precios en iPhones, Samsung, Xiaomi y más.">
+    <meta name="keywords" content="celulares, smartphones, compra, venta, cambio, iPhone, Samsung, Xiaomi">
+    <title>Celulares Rz - Compra, Venta y Cambio de Smartphones</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="rz.css">
+</head>
+<body>
+    <!-- Header y Navegación -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-img float">
+                    <img src="Imagen de WhatsApp 2025-09-23 a las 23.33.31_8deff7d5.jpg" alt="Celulares R-z Logo" loading="lazy">
+                </div>
+                <span class="logo-text">Celulares Rz</span>
+            </a>
+            
+            <button class="hamburger" aria-label="Menú de navegación" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <nav class="nav-menu" aria-label="Navegación principal">
+                <ul>
+                    <li class="nav-item"><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="#productos" class="nav-link">Productos</a></li>
+                    <li class="nav-item"><a href="#cambio" class="nav-link">Vende o Cambia</a></li>
+                    <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+                    <li class="nav-item"><button class="theme-toggle" id="theme-toggle" aria-label="Cambiar modo claro/oscuro" style="display:none;"><i class="fas fa-moon" aria-hidden="true"></i> Modo Oscuro</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container hero-content">
+            <h1>Celulares R-z</h1>
+            <a href="#productos" class="btn pulse">Explorar Productos</a>
+        </div>
+    </section>
+
+    <!-- Motor de búsqueda -->
+    <section class="search-section" aria-label="Búsqueda de productos">
+        <div class="container">
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Busca tu modelo favorito..." aria-label="Buscar productos">
+                <button class="search-btn" aria-label="Buscar"><i class="fas fa-search" aria-hidden="true"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Video Promocional iPhone -->
+    <section id="video-promocional-iphone" class="video-section">
+        <div class="video-container">
+            <video autoplay muted loop playsinline class="promo-video" aria-label="Video promocional iPhone 17 Pro Max">
+                <source src="Video de WhatsApp 2025-09-27 a las 22.34.13_3ac9fc23.mp4" type="video/mp4">
+                Tu navegador no soporta videos HTML5.
+            </video>
+            <div class="video-overlay">
+                <h2>iPhone Pro Max</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Venta y Cambio -->
+    <section id="cambio" class="trade-section">
+        <div class="container">
+            <h2 class="section-title">Vende o Cambia tu Celular</h2>
+            <div class="trade-container">
+                <div class="trade-info">
+                    <h3>¿Tienes un celular que ya no usas?</h3>
+                    <p>En Celulares R-z te ofrecemos la mejor valoración por tu dispositivo. Puedes venderlo o usarlo como parte de pago para tu próximo smartphone.</p>
+                    
+                    <div class="trade-steps">
+                        <div class="trade-step">
+                            <div class="step-number">1</div>
+                            <div>
+                                <h4>Contactános</h4>
+                                <p>Comunícate con nosotros por WhatsApp o completa el formulario.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="trade-step">
+                            <div class="step-number">2</div>
+                            <div>
+                                <h4>Envía las fotos</h4>
+                                <p>Mándanos fotos de tu dispositivo por Instagram o WhatsApp.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="trade-step">
+                            <div class="step-number">3</div>
+                            <div>
+                                <h4>Recibe tu valoración</h4>
+                                <p>Te daremos el mejor precio por tu dispositivo en 24 horas.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="trade-step">
+                            <div class="step-number">4</div>
+                            <div>
+                                <h4>¡Listo!</h4>
+                                <p>Acuerda la entrega o canjea por un nuevo dispositivo.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="trade-form">
+                    <h3>Solicita tu valoración</h3>
+                    <form id="valuation-form">
+                        <div class="form-group">
+                            <label for="full-name" class="form-label">Nombre completo</label>
+                            <input type="text" id="full-name" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Teléfono</label>
+                            <input type="tel" id="phone" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="device-model" class="form-label">Modelo del dispositivo</label>
+                            <input type="text" id="device-model" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="device-condition" class="form-label">Condición del dispositivo</label>
+                            <select id="device-condition" class="form-input" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="excelente">Excelente (como nuevo)</option>
+                                <option value="bueno">Bueno (algunos rasguños)</option>
+                                <option value="regular">Regular (defectos visibles)</option>
+                                <option value="malo">Malo (pantalla rota o fallas)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="additional-message" class="form-label">Mensaje adicional</label>
+                            <textarea id="additional-message" class="form-input"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn">Solicitar Valoración</button>
+                    </form>
+                    
+                    <div class="instagram-connect">
+                        <h3>¿Prefieres contactarnos por Instagram?</h3>
+                        <p>Envíanos fotos de tu dispositivo por Instagram y te daremos una valoración rápida.</p>
+                        <a href="https://www.instagram.com/rz.kxx/" class="instagram-btn" target="_blank" rel="noopener">
+                            <i class="fab fa-instagram" aria-hidden="true"></i> @rz.kxx
+                        </a>
+                        <p>Al contactarnos, envía el mensaje: <em>"Hola Celulares R-z, quisiera vender o cambiar mi celular por otro"</em></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    
+
+<!-- Sección de Accesorios -->
+<section id="accesorios" class="accessories-section">
+    <div class="container">
+        <h2 class="section-title">¿Quieres Comprar Accesorios?</h2>
+        <p class="section-subtitle">Selecciona los accesorios que necesitas para tu dispositivo</p>
+        
+        <!-- Navegación por pestañas -->
+        <div class="tabs-navigation">
+            <div class="tab-nav active" data-tab="step1">
+                <span>Paso 1</span>
+                <small>Marca</small>
+            </div>
+            <div class="tab-nav" data-tab="step2">
+                <span>Paso 2</span>
+                <small>Accesorio</small>
+            </div>
+            <div class="tab-nav" data-tab="step3">
+                <span>Paso 3</span>
+                <small>Modelo</small>
+            </div>
+        </div>
+        
+        <div class="accessories-container">
+            <!-- Paso 1: Seleccionar marca -->
+            <div class="step tab-content active" id="step1">
+                <h3>¿Para qué marca es tu dispositivo?</h3>
+                <div class="brands-grid">
+                    <div class="brand-card" data-brand="apple">
+                        <i class="fab fa-apple"></i>
+                        <span>Apple iPhone</span>
+                    </div>
+                    <div class="brand-card" data-brand="samsung">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>Samsung</span>
+                    </div>
+                    <div class="brand-card" data-brand="xiaomi">
+                        <i class="fas fa-phone"></i>
+                        <span>Xiaomi</span>
+                    </div>
+                    <div class="brand-card" data-brand="huawei">
+                        <i class="fas fa-mobile"></i>
+                        <span>Huawei</span>
+                    </div>
+                    <div class="brand-card" data-brand="otros">
+                        <i class="fas fa-ellipsis-h"></i>
+                        <span>Otra Marca</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Paso 2: Seleccionar tipo de accesorio -->
+            <div class="step tab-content" id="step2">
+                <h3>¿Qué tipo de accesorio necesitas?</h3>
+                <div class="accessories-grid">
+                    <div class="accessory-card" data-type="estuche">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>Estuches</span>
+                    </div>
+                    <div class="accessory-card" data-type="vidrio">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Vidrio Templado</span>
+                    </div>
+                    <div class="accessory-card" data-type="cargador">
+                        <i class="fas fa-bolt"></i>
+                        <span>Cargadores</span>
+                    </div>
+                    <div class="accessory-card" data-type="audifonos">
+                        <i class="fas fa-headphones"></i>
+                        <span>Audífonos</span>
+                    </div>
+                    <div class="accessory-card" data-type="cable">
+                        <i class="fas fa-plug"></i>
+                        <span>Cables USB</span>
+                    </div>
+                    <div class="accessory-card" data-type="powerbank">
+                        <i class="fas fa-battery-full"></i>
+                        <span>Power Banks</span>
+                    </div>
+                    <div class="accessory-card" data-type="soporte">
+                        <i class="fas fa-car"></i>
+                        <span>Soportes para Auto</span>
+                    </div>
+                    <div class="accessory-card" data-type="inalambrico">
+                        <i class="fas fa-broadcast-tower"></i>
+                        <span>Carga Inalámbrica</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Paso 3: Especificar modelo -->
+            <div class="step tab-content" id="step3">
+                <h3>¿Qué modelo específico necesitas?</h3>
+                <div class="model-selection">
+                    <input type="text" class="form-input" id="modelo-input" 
+                           placeholder="Ej: iPhone 15 Pro Max, Samsung S25, etc.">
+                    <p class="help-text">Si no estás seguro, puedes escribir "No estoy seguro"</p>
+                </div>
+                
+                <!-- Botones de navegación -->
+                <div class="tab-buttons">
+                    <button class="btn secondary-btn tab-prev" data-prev="step2">
+                        ← Anterior
+                    </button>
+                </div>
+            </div>
+
+            <!-- Botón de enviar -->
+            <div class="submit-section">
+                <button class="btn primary-btn large-btn" id="send-accessories-btn" disabled>
+                    <i class="fab fa-whatsapp"></i> Enviar Información por WhatsApp
+                </button>
+                <p class="help-text">Al hacer clic se abrirá WhatsApp con tu pedido</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+    
+    <!-- Sección de Video Promocional Samsung -->
+    <section id="video-promocional-samsung" class="video-section">
+        <div class="video-container">
+            <video autoplay muted loop playsinline class="promo-video" aria-label="Video promocional Samsung Galaxy S25 Ultra">
+                <source src="Video de WhatsApp 2025-09-27 a las 22.34.18_ec84c3b0.mp4" type="video/mp4">
+                Tu navegador no soporta videos HTML5.
+            </video>
+            <div class="video-overlay">
+                <h2>Samsung Galaxi</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Testimonios -->
+    <section id="testimonios" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Lo que Dicen Nuestros Clientes</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Vendí mi iPhone XR y obtuve un precio justo. El proceso fue rápido y sin complicaciones. ¡Recomiendo totalmente sus servicios!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Cliente Carlos Mendoza" class="author-avatar lazy-load" loading="lazy">
+                        <div>
+                            <h4>Carlos Mendoza</h4>
+                            <div class="rating" aria-label="Calificación: 5 estrellas">
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Cambié mi Samsung S10 por un iPhone 13 y la experiencia fue excelente. Me orientaron para elegir el mejor equipo según mis necesidades."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Cliente Ana Rodríguez" class="author-avatar lazy-load" loading="lazy">
+                        <div>
+                            <h4>Ana Rodríguez</h4>
+                            <div class="rating" aria-label="Calificación: 4.5 estrellas">
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star-half-alt" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"El servicio por Instagram es super eficiente. Envíe fotos de mi celular y en menos de una hora ya tenía una oferta. ¡Genial!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Cliente Javier López" class="author-avatar lazy-load" loading="lazy">
+                        <div>
+                            <h4>Javier López</h4>
+                            <div class="rating" aria-label="Calificación: 5 estrellas">
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                                <i class="fas fa-star" aria-hidden="true"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone" aria-hidden="true"></i>
+                        <div>
+                            <h3>Teléfono</h3>
+                            <p>+502 4338 7324</p>
+                        </div>
+                    </div>
+                    
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-clock" aria-hidden="true"></i>
+                        <div>
+                            <h3>Horario de Atención</h3>
+                            <p>Lunes a Sábado: 7:00AM - 8:30PM</p>
+                        </div>
+                    </div>
+                    
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nombre</label>
+                        <input type="text" id="name" class="form-input" placeholder="Tu nombre" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" class="form-input" placeholder="Tu email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" class="form-input" placeholder="Tu mensaje" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- Sección de Ubicación -->
+    <section id="mapa-tienda" class="seccion-mapa">
+        <div class="contenedor-mapa">
+            <h2 class="titulo-mapa">📍 Nuestra Ubicación</h2>
+            <p class="subtitulo-mapa">Visítanos en San Antonio La Paz, El Progreso, Aldea Agua Caliente</p>
+            
+            <div class="contenedor-iframe">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3863.634835716844!2d-90.1473157246976!3d14.50288907795582!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8589a3bb82b8b0b5%3A0x1eea9e4c6d6666f1!2sSan%20Antonio%20La%20Paz,%20El%20Progreso!5e0!3m2!1ses-419!2sgt!4v1707081600000!5m2!1ses-419!2sgt" 
+                    width="100%" 
+                    height="400"
+                    style="border:0; border-radius: 15px;"
+                    allowfullscreen 
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Ubicación exacta en San Antonio La Paz, El Progreso, Aldea Agua Caliente">
+                </iframe>
+            </div>
+            
+            <div class="info-ubicacion">
+                <div class="detalle-ubicacion">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h3>Dirección Exacta</h3>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="acciones-mapa">
+                <a href="https://maps.app.goo.gl/9uut4atY3N3LgHjj7" class="boton-mapa" target="_blank">
+                    <i class="fas fa-directions"></i>
+                    Abrir en Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <a href="#" class="footer-logo">Celulares R-z</a>
+                    <p>Tu tienda de confianza para comprar, vender o cambiar tu smartphone. Los mejores precios y servicio de calidad.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/rz.kxx/" class="social-icon" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                        <a href="https://wa.me/50243387324?text=Hola%20Celulares%20R-z,%20quisiera%20vender%20o%20cambiar%20mi%20celular%20por%20otro" class="social-icon" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3>Enlaces Rápidos</h3>
+                    <div class="footer-links">
+                        <a href="#inicio" class="footer-link">Inicio</a>
+                        <a href="#productos" class="footer-link">Productos</a>
+                        <a href="#cambio" class="footer-link">Vende o Cambia</a>
+                        <a href="#testimonios" class="footer-link">Reseñas</a>
+                        <a href="#contacto" class="footer-link">Contacto</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3>Newsletter</h3>
+                    <p>Suscríbete para recibir ofertas exclusivas</p>
+                    <form id="newsletter-form">
+                        <div class="form-group">
+                            <input type="email" class="form-input" placeholder="Tu email" required aria-label="Email para newsletter">
+                        </div>
+                        <button type="submit" class="btn">Suscribirse</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Celulares R-z. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/50243387324?text=Hola%20Celulares%20R-z,%20quisiera%20vender%20o%20cambiar%20mi%20celular%20por%20otro" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <!-- Modal para consultas -->
+    <div id="consultModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('consultar')">&times;</span>
+            <h2>Consultar Disponibilidad</h2>
+            <form id="consultForm">
+                <div class="form-group">
+                    <label for="consult-name">Nombre completo</label>
+                    <input type="text" id="consult-name" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="consult-phone">Teléfono</label>
+                    <input type="tel" id="consult-phone" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="product-interest">Producto de interés</label>
+                    <input type="text" id="product-interest" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="consult-message">Mensaje</label>
+                    <textarea id="consult-message" class="form-input" required></textarea>
+                </div>
+                <button type="submit" class="btn">Enviar Consulta</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="rz.js"></script>
+</body>
+</html>
